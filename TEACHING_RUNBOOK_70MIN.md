@@ -1,3 +1,5 @@
+> Archived lesson plan. Use the [current Git Trails instructor guide](https://github.com/nipunbatra/git-playground#for-instructors) for CS 203.
+
 # GitQuest 70-Minute Teaching Narrative
 
 ## Outcome
